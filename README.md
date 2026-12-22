@@ -8,6 +8,16 @@ I'm a Computer Science student at Arizona State University in the accelerated 4+
 - React, HTML, CSS, Three.js
 - PostgreSQL, Docker, Git
 
+## Projects
+
+### [MovieMatch](https://github.com/Alfaroqomar/573MovieProj)
+
+A team project at ASU that combines collaborative filtering with LLM reranking for movie recommendations using MovieLens 32M.
+
+I worked with a teammate on the Ollama integration, LLM response validation, fallback handling, and evaluation.
+
+[My branch](https://github.com/Alfaroqomar/573MovieProj/tree/shlok-llm-integration) | [LLM validation results](https://github.com/Alfaroqomar/573MovieProj/blob/shlok-llm-integration/LLM_VALIDATION.md)
+
 ## Currently
 
 - Practicing data structures and algorithms in Python
