@@ -10,6 +10,12 @@ I'm a Computer Science student at Arizona State University in the accelerated 4+
 
 ## Projects
 
+### [LiDAR Studio](https://github.com/Shlok5781/lidar-studio)
+
+**[Live Demo](https://lidar-studio-tau.vercel.app)** | [Source Code](https://github.com/Shlok5781/lidar-studio)
+
+An interactive browser-based 3D annotation workspace built with React, TypeScript, Three.js, and WebGL. Explore 186,179 synthetic LiDAR points, edit synchronized 3D cuboids in four viewports, and visualize their projections across six simulated camera feeds. Includes undo/redo, JSON import/export, and local persistence.
+
 ### [MovieMatch](https://github.com/Shlok5781/MovieMatch)
 
 A team project at ASU that combines collaborative filtering with LLM reranking for movie recommendations using MovieLens 32M.
