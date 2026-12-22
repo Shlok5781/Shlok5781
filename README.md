@@ -18,6 +18,10 @@ I worked with a teammate on the Ollama integration, LLM response validation, fal
 
 [LLM integration branch](https://github.com/Shlok5781/MovieMatch/tree/shlok-llm-integration) | [LLM validation results](https://github.com/Shlok5781/MovieMatch/blob/shlok-llm-integration/LLM_VALIDATION.md)
 
+### [Point Cloud Explorer](https://github.com/Shlok5781/point-cloud-explorer)
+
+A standalone portfolio demo with synthetic point clouds, synchronized top, front and side views, and an editable 3D bounding box.
+
 ## Currently
 
 - Practicing data structures and algorithms in Python
