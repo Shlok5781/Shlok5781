@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Shlok Patel
 
-<!--
-**Shlok5781/Shlok5781** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at Arizona State University in the accelerated 4+1 BS/MS program. I'm interested in software engineering, AI, and 3D visualization, especially LiDAR and point clouds. I also enjoy video editing.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python, Java, JavaScript, SQL
+- React, HTML, CSS, Three.js
+- PostgreSQL, Docker, Git
+
+## Currently
+
+- Practicing data structures and algorithms in Python
+- Exploring 3D visualization and machine learning
+- Looking for Summer 2027 internships
+
+[LinkedIn](https://www.linkedin.com/in/shlok-patel0910/)
